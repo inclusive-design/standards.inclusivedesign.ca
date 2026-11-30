@@ -10,7 +10,7 @@ layout: layouts/base
 excerpt: ''
 previewImage: ''
 previewImageAlt: ''
-bannerTitle: Getting Started
+bannerTitle: ''
 bannerText: ''
 bannerImage: ''
 bannerImageAlt: ''
