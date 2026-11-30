@@ -20,7 +20,7 @@ bannerImageAlt: ''
 outro: ''
 ---
 
-**Do we have funding for accessibility including supports such as ASL interpretation, personal support costs and assistive technologies?**
+**Do we have funding for accessibility including supports such as ASL interpretation, care worker support and assistive technologies?**
 
 See:
 
@@ -50,14 +50,14 @@ See:
 * [Provide chairpersons with practical support and tools for accessibility](/guidelines/actions/provide-chairpersons-with-practical-support-and-tools-for-accessibility/)
 * [Provide ongoing accessibility training](/guidelines/actions/provide-ongoing-accessibility-training/)
 
-**Do we provide support for new members?**
+**Do we provide support for new committee members?**
 
 See:
 
 * [Provide a welcome package for new members](/guidelines/actions/provide-a-welcome-package-for-new-members/)
 * [Provide guidance and ongoing support to new members](/guidelines/actions/provide-guidance-and-ongoing-support-to-new-members/)
 
-**Do our committees decide on work practices and processes together?**
+**Do our committee members collaborate on developing work practices and processes?**
 
 See: 
 
@@ -98,7 +98,7 @@ See:
 * [Build organizational commitment to inclusion](/guidelines/actions/build-organizational-commitment-to-inclusion/)
 * [Show accountability and build trust with D/disabled and D/deaf people](/guidelines/actions/show-accountability-and-build-trust-with-disabled-and-deaf-people/)
 
-**Do we get feedback and address it?** 
+**Do we ask for feedback and address it?** 
 
 See:
 
