@@ -1,15 +1,15 @@
 ---
-translationKey: provide-guidance-and-ongoing-support-to-new-members
-title: Provide guidance and ongoing support to new members
+translationKey: provide-guidance-and-ongoing-support-to-new-committee-members
+title: Provide guidance and ongoing support to new committee members
 uuid: 64506dee
 draft: false
 quick: |-
-  - Pair members with a mentor or buddy so they can provide contextualized advice and help with navigating committee work.
-      - Match new members with more experienced or returning members.
-      - Consider matching members with someone who has similar lived experiences.
+  - Pair new committee members with a mentor or buddy so they can provide contextualized advice and help with navigating committee work.
+      - Match new committee members with more experienced committee members.
+      - Consider matching people who have similar lived experiences.
   - Offer one-on-one meetings to go through processes and information.
   - Provide visual aids or diagrams to explain complex processes or workflows.
-  - Hold an initial practice session for new members or those unfamiliar with the tools, technologies and procedures.
+  - Hold an initial practice session for new committee members or those unfamiliar with the tools, technologies and procedures.
 longterm: |-
   - Encourage a culture of shared learning and open questions.
   - Have a dedicated contact person to help with questions about accessibility or committee work.
