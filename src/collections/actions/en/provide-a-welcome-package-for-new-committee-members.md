@@ -1,6 +1,6 @@
 ---
-translationKey: provide-a-welcome-package-for-new-members
-title: Provide a welcome package for new members
+translationKey: provide-a-welcome-package-for-new-committee-members
+title: Provide a welcome package for new committee members
 uuid: 9921aa47
 draft: false
 quick: |-
@@ -13,7 +13,7 @@ quick: |-
   - Contact points for accessibility supports
 longterm: |-
   - Provide documents, materials and technologies based on roles and responsibilities
-  - Provide information in flexible, small, digestible parts by using multiple shorter orientation sessions instead of one long session. This will give new members time to process the information and ask questions
+  - Provide information in flexible, small, digestible parts by using multiple shorter orientation sessions instead of one long session. This will give new committee members time to process the information and ask questions
 moreInformation: ''
 examples: |-
   - [Canada – Digital Governance Standards Institute (DGSI)](https://dgc-cgn.org/digital-standards/) has an orientation session for all new committee members.
