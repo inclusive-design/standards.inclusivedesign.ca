@@ -54,8 +54,8 @@ See:
 
 See:
 
-* [Provide a welcome package for new members](/guidelines/actions/provide-a-welcome-package-for-new-members/)
-* [Provide guidance and ongoing support to new members](/guidelines/actions/provide-guidance-and-ongoing-support-to-new-members/)
+* [Provide a welcome package for new committee members](/guidelines/actions/provide-a-welcome-package-for-new-committee-members/)
+* [Provide guidance and ongoing support to new committee members](/guidelines/actions/provide-guidance-and-ongoing-support-to-new-committee-members/)
 
 **Do our committee members collaborate on developing work practices and processes?**
 
