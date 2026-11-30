@@ -31,6 +31,10 @@ outro: |-
 
   <!-- search -->
 
+  ## Getting Started
+
+  Not sure where to begin? Check out the [getting started](/guidelines/getting-started) page
+
   ## Help Us Build the Knowledge Base
 
   Have an example of an accessible practice, process, or initiative? We'd love to hear from you. Sharing examples helps build knowledge and inspire other standards development organizations working to make standards development more inclusive.
