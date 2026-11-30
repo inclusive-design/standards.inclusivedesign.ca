@@ -33,7 +33,7 @@ outro: |-
 
   ## Getting Started
 
-  Not sure where to begin? Check out the [getting started](/guidelines/getting-started) page
+  Not sure where to begin? Check out the [getting started](/guidelines/getting-started) page.
 
   ## Help Us Build the Knowledge Base
 
