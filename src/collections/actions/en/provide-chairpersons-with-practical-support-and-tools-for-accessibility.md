@@ -1,5 +1,5 @@
 ---
-translationKey: provide-chairs-with-practical-support-and-tools-for-accessibility
+translationKey: provide-chairpersons-with-practical-support-and-tools-for-accessibility
 title: Provide chairpersons with practical support and tools for accessibility
 uuid: 3d6901ef
 draft: false
