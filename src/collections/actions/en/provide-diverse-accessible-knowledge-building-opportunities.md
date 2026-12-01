@@ -5,7 +5,7 @@ uuid: d61f445c
 draft: false
 quick: ''
 longterm: |-
-  - Support new members in building the skills and knowledge needed to contribute meaningfully.
+  - Support new committee members in building the skills and knowledge needed to contribute meaningfully.
   - Create workshops and training sessions for both foundational and role-specific training.
   - Partner with educational institutions to co-create learning modules.
   - Support different ways of learning with interactive tools like quizzes, videos, and step-by-step guides.
