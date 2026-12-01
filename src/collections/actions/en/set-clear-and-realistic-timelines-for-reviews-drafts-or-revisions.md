@@ -10,7 +10,7 @@ quick: |-
   - Remind committee members of deadlines in advance.
   - Build in buffer time for deadlines, especially for people with access needs, and people in different time zones.
   - Adjust timelines if more time is needed for accessibility, translation, or review.
-  - Allocate enough time for members to review long documents at a manageable pace.
+  - Allocate enough time for committee members to review long documents at a manageable pace.
   - Where possible, break large reading loads into prioritized chunks.
 longterm: ''
 moreInformation: '- The [Open Data Institute’s guidance](https://standards.theodi.org/creating-open-standards/developing-standards/review/) on reviewing open standards stresses transparent, planned, and resourced review cycles.'
