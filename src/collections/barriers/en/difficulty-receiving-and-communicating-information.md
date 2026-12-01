@@ -17,7 +17,7 @@ problem: |-
   People may also have trouble sharing their thoughts or participating. Some things to consider include:
 
   - Meetings that lack structured ways to take turns or contribute often leave out neurodiverse people who require clear structures. This can also be a disadvantage for people who depend on sign language/interpretation, such as D/deaf and Hard of Hearing people.
-  - Without clear cues, new members often worry about interrupting and miss opportunities to contribute.
+  - Without clear cues, new committee members often worry about interrupting and miss opportunities to contribute.
   - Lack of quiet or low-stimulation options can make participation harder for people with sensory sensitivities.
   - Poor audio, video, or caption quality in remote meetings can prevent people from fully participating.
   - People are less likely to continue sharing when they don’t get feedback on whether their contributions were received or understood.
