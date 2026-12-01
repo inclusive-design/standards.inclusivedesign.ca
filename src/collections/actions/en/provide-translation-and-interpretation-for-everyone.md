@@ -7,7 +7,7 @@ quick: |-
   - Offer translation and sign language interpretation support from the start and make it normal for everyone to use.
   - Use the automated transcript feature in video conferencing applications and save transcripts to share after the meeting. Check the saved transcripts for any errors or discrepancies after each meeting.
   - Test whether transcripts are working in advance.
-  - Rotate meeting languages based on members’ needs, and provide interpretation when needed.
+  - Rotate meeting languages based on participants’ needs, and provide interpretation when needed.
   - Support smaller working groups in members’ native languages so they can participate more fully.
   - Give extra time for discussions and allow follow-up later, especially in international groups.
 longterm: ''
