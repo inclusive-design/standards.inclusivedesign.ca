@@ -13,7 +13,7 @@ quick: |-
   - Assign two different facilitators:
       - One to watch the online chat and support online participants
       - One to support in-person participants
-  - Repeat questions or comments from in-room participants for online members and vise-versa.
+  - Repeat questions or comments from in-room participants for online participants and vise-versa.
   - When screen-sharing, narrate visual content for those who are blind or have low vision.
   - Use lighting so that people can see faces and interpreters.
   - Reduce background noise where possible.
