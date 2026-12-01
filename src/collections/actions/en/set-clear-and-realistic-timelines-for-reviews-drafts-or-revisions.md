@@ -7,7 +7,7 @@ quick: |-
   - Plan extra time (20-30%) more than you think is needed.
   - Share clear timelines upfront and update them with committee member input.
   - Break big tasks or decisions into smaller steps with clear deadlines.
-  - Remind members of deadlines in advance.
+  - Remind committee members of deadlines in advance.
   - Build in buffer time for deadlines, especially for people with access needs, and people in different time zones.
   - Adjust timelines if more time is needed for accessibility, translation, or review.
   - Allocate enough time for members to review long documents at a manageable pace.
