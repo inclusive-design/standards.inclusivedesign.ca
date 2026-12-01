@@ -4,7 +4,7 @@ title: Empower chairpersons and facilitators to manage conflict
 uuid: 20dc168e
 draft: false
 quick: |-
-  - Encourage all members to use active listening, empathy, and respectful disagreement before starting every meeting.
+  - Encourage all committee members to use active listening, empathy, and respectful disagreement before starting every meeting.
   - Train chairpersons on how to handle conflicts, help the group agree, and run meetings in an accessible way.
   - Give chairpersons tools and resources to run discussions, especially when power differences exist.
   - Teach chairpersons when and how to step in if someone is dominating or others are being left out.
@@ -18,7 +18,7 @@ quick: |-
 longterm: |-
   - Develop clear conflict policies for meetings
       - Have written rules about professional conduct, respect, and how conflicts are handled.
-      - Make these rules visible to all members and revisit them regularly.
+      - Make these rules visible to all committee members and revisit them regularly.
   - Train facilitators and chairpersons on conflict resolution.
   - Update conflict resolution training as new techniques or challenges arise.
   - Create a permanent mediator position to help with disputes during meetings.
