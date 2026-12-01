@@ -6,6 +6,7 @@ draft: false
 quick: |-
   - Use a camera that shows the whole room, so that online people can see who is speaking.
   - Ensure high-quality microphones and speakers are installed for hybrid meetings.
+  - Do a full audio and video check before the meeting.
   - Start meetings with a reminder that all voices are welcome, both online and in-person.
   - Ask speakers to say their name before they speak.
   - Ask all participants to use good microphones for better audio quality. If that isn't possible, have someone with a good microphone repeat what was said.
