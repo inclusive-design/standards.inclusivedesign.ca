@@ -11,7 +11,7 @@ problem: |-
   - Interrupting to join the conversation
   - Openly disagreeing with others
 
-  This can exclude or disadvantage members who:
+  This can exclude or disadvantage committee members who:
 
   - Prefer listening before speaking
   - Prefer communication in chat
