@@ -9,6 +9,7 @@
 .guidelines,
 .guidelines-sitemap,
 .guidelines-visualmap,
+.getting-started,
 .topic,
 .topics {
 	.banner {
@@ -116,6 +117,19 @@
 		height: 4rem;
 		width: auto;
 	}
+}
+
+.getting-started .question-block {
+	padding-bottom: 3rem;
+}
+
+.getting-started .question, .getting-started ol li::marker {
+	font-size: larger;
+	font-weight: 600;
+}
+
+.getting-started .actions {
+	padding: 1rem;
 }
 
 .barrier nav,

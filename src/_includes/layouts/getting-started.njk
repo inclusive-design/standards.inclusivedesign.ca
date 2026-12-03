@@ -1,0 +1,30 @@
+{% extends "layouts/base.njk" %}
+
+{% set pageType = 'getting-started' %}
+
+{% block content %}
+<article class="article">
+	<div class="wrapper flow">
+        <ol>
+        {% for question in collections['questions_' + lang] %}
+            <li class="question-block">
+                <div class="question">
+                    {{ question.data.question }}
+                </div>
+                {% if question.data.relatedActions | length > 0 %}
+                <div class="actions">
+                    See
+                    <ul>
+                    {% for actionId in question.data.relatedActions %}
+                        {% set action = collections['actions_' + lang] | find('data.uuid', actionId) %}
+                        <li><a href="{{ action.url }}">{{ action.data.title }}</a></li>
+                    {% endfor %}
+                    </ul>
+                </div>
+                {% endif %}
+            </li>
+        {% endfor %}
+        </ol>
+    </div>
+</article>
+{% endblock %}
