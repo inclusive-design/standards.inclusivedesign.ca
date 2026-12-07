@@ -4,7 +4,7 @@ title: Lack of clear and accessible onboarding process
 uuid: 76ee246e
 draft: false
 problem: |-
-  Many organizations don’t have an onboarding process for new members, which can cause several problems including:
+  Many organizations don’t have an onboarding process for new committee members, which can cause several problems including:
 
   - New members may have to figure things out on their own or rely on friends or colleagues for guidance.
   - Members can feel overwhelmed, unsure of what’s expected, or confused about how to work with others.

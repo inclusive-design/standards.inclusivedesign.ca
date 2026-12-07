@@ -10,7 +10,7 @@ quick: |-
       - Other meetings can work best for Asia and the Pacific
   - Consider having two meetings at different times which cover the same topics.
   - Check regional holidays and observances when scheduling meetings. Try to avoid major holidays in different regions, or offer alternative ways for people to participate if a meeting falls during a holiday period.
-  - Check with members to make sure the meeting times still work, and change them when needed.
+  - Check with committee members to make sure the meeting times still work, and change them when needed.
   - Record meetings and share the recording and notes afterwards.
   - Share agendas and documents early, so people in different time zones can review them.
   - Allow people to give input in writing, not only during live meetings.

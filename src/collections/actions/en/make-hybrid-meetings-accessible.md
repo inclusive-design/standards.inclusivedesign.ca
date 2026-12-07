@@ -6,13 +6,14 @@ draft: false
 quick: |-
   - Use a camera that shows the whole room, so that online people can see who is speaking.
   - Ensure high-quality microphones and speakers are installed for hybrid meetings.
+  - Do a full audio and video check before the meeting.
   - Start meetings with a reminder that all voices are welcome, both online and in-person.
   - Ask speakers to say their name before they speak.
   - Ask all participants to use good microphones for better audio quality. If that isn't possible, have someone with a good microphone repeat what was said.
   - Assign two different facilitators:
       - One to watch the online chat and support online participants
       - One to support in-person participants
-  - Repeat questions or comments from in-room participants for online members and vise-versa.
+  - Repeat questions or comments from in-room participants for online participants and vise-versa.
   - When screen-sharing, narrate visual content for those who are blind or have low vision.
   - Use lighting so that people can see faces and interpreters.
   - Reduce background noise where possible.

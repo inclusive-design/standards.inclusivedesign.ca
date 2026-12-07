@@ -33,7 +33,7 @@ quick: |-
   - Provide breaks and allow people to step away without judgment.
   - Allow anonymous feedback or a way to talk directly to the chairperson.
   - Share clear meeting rules so everyone knows how to take turns and ask questions.
-  - Check in with quieter members to make sure they are included.
+  - Check in with quieter participants to make sure they are included.
   - Offer online attendance for all meetings so people with mobility, transportation, or health challenges can participate.
 longterm: ''
 moreInformation: |-

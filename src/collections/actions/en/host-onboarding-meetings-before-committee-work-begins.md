@@ -4,7 +4,7 @@ title: Host onboarding meetings before committee work begins
 uuid: 7f21a35b
 draft: false
 quick: |-
-  Co-chairs should meet with new members individually to:
+  Co-chairs should meet with new committee members individually to:
 
   - Introduce the structure and goals of the committee
   - Clarify roles, expectations, and responsibilities
