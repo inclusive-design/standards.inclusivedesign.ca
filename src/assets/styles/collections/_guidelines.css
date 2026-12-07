@@ -124,8 +124,8 @@
 }
 
 .getting-started .question, .getting-started ol li::marker {
-	font-size: larger;
-	font-weight: 600;
+	font-size: 1.4rem;
+	font-weight: var(--font-weight-semibold);
 }
 
 .getting-started .actions {
