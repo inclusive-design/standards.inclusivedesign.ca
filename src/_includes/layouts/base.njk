@@ -21,22 +21,6 @@
     <div class="banner">
       <div class="wrapper">
         <div class="banner__content flow">
-          {% if translationKey == 'topics' or translationKey == 'actions' or translationKey == 'barriers' or translationKey == 'site-map' or translationKey == 'glossary' %}
-          {% set breadcrumbKeys = ['guidelines', title] %}
-          {% set breadcrumbLinks = [] %}
-          {% for breadcrumbKey in breadcrumbKeys %}
-          {% if not loop.last %}
-          {% set breadcrumb = collections['pages_' + lang] | find('data.translationKey', breadcrumbKey) %}
-          {% set linkTitle = breadcrumb.data.shortTitle if breadcrumb.data.shortTitle else breadcrumb.data.title %}
-          {% set breadcrumbLinks = breadcrumbLinks.concat({ 'title' : linkTitle, 'url' : breadcrumb.url }) %}
-          {% endif %}
-          {% if loop.last %}
-              {% set lastLinkTitle = shortTitle if shortTitle else title %}
-              {% set breadcrumbLinks = breadcrumbLinks.concat({ 'title' : lastLinkTitle, 'url' : url }) %}
-          {% endif %}
-          {% endfor %}
-          {% include "partials/components/breadcrumb.njk" %}
-          {% endif %}
           <h1>{{ title }}</h1>
           {% if bannerText %}
           {{ bannerText | renderContent('md') | safe }}
