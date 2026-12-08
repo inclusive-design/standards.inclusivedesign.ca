@@ -51,6 +51,8 @@ export default function eleventy(eleventyConfig) {
 
 		eleventyConfig.addCollection(`terms_${lang}`, (collection) => collection.getFilteredByGlob(`src/collections/terms/${lang}/*.md`).toSorted((a, b) => a.data.term.localeCompare(b.data.term)));
 
+		eleventyConfig.addCollection(`questions_${lang}`, (collection) => collection.getFilteredByGlob(`src/collections/questions/${lang}/*.md`).toSorted((a, b) => (a.data.order || 0) - (b.data.order || 0)));
+
 		eleventyConfig.addCollection(`pages_${lang}`, (collection) => collection.getFilteredByGlob(`src/collections/pages/${lang}/*.md`));
 
 		eleventyConfig.addCollection(`projects_${lang}`, (collection) => collection.getFilteredByGlob(`src/collections/projects/${lang}/*.md`));
