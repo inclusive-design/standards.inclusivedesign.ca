@@ -24,6 +24,7 @@
     --color-red: hsl(359deg 64% 63% / 100%);
     --color-guidelines-blue: hsl(179deg 54% 34% / 100%);
     --color-guidelines-blue-light: hsl(178.9deg 28.5% 62.2% / 50%);
+    --color-guidelines-blue-light-75: hsl(178.9deg 28.5% 75% / 50%);
     --color-guidelines-green: hsl(107deg 25% 47% / 100%);
     --color-guidelines-green-light: hsl(107deg 32.6% 63.9% / 50%);
     --color-guidelines-yellow: hsl(40deg 59% 46% / 100%);
