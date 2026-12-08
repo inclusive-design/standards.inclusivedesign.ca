@@ -151,7 +151,7 @@
 }
 
 .getting-started li.question-block:nth-child(even) {
-	background-color: var(--color-guidelines-blue-light-75);
+	background-color: var(--fl-bgColor, var(--color-guidelines-blue-light-75));
 }
 
 .getting-started .question,
