@@ -13,7 +13,7 @@
                 </div>
                 {% if question.data.relatedActions | length > 0 %}
                 <div class="actions">
-                    See
+                    {% __ 'see' %}
                     <ul>
                     {% for actionId in question.data.relatedActions %}
                         {% set action = collections['actions_' + lang] | find('data.uuid', actionId) %}
