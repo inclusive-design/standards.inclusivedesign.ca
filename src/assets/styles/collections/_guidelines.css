@@ -119,17 +119,49 @@
 	}
 }
 
-.getting-started .question-block {
-	padding-bottom: 3rem;
+.getting-started .article {
+	padding-block: 0;
+	padding-inline: 0;
 }
 
-.getting-started .question, .getting-started ol li::marker {
+/* In order to have alternating background colours for the list items and have that background
+   be behind the list item number, we need to have our own counter for the list items. */
+.getting-started ol {
+	counter-reset: question;
+	list-style: none;
+	padding: 4rem 0;
+}
+
+/* The first column in the grid is the counter, the second is the question and links */
+.getting-started li.question-block {
+	counter-increment: question;
+	display: grid;
+	grid-template-columns: 3rem 1fr;
+	padding: 1.75rem;
+}
+
+.getting-started li.question-block::before {
+	content: counter(question) ".";
+	padding-left: .5rem;
+}
+
+/* Everything except the counter should be in grid column 2 */
+.getting-started li.question-block > * {
+	grid-column: 2;
+}
+
+.getting-started li.question-block:nth-child(even) {
+	background-color: var(--color-guidelines-blue-light-75);
+}
+
+.getting-started .question,
+.getting-started li.question-block::before {
 	font-size: 1.4rem;
 	font-weight: var(--font-weight-semibold);
 }
 
 .getting-started .actions {
-	padding: 1rem;
+	padding-top: 1rem;
 }
 
 .barrier nav,
