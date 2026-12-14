@@ -48,6 +48,11 @@
             {% set buttonLabel = 'browse-actions' %}
             {% set isPrimary = false %}
             {% include "partials/components/link-button.njk" %}
+
+            {% set link = (collections['pages_' + lang] | find('data.translationKey', 'getting-started')).url %}
+            {% set buttonLabel = 'getting-started' %}
+            {% set isPrimary = false %}
+            {% include "partials/components/link-button.njk" %}
           </div>
         {% endif %}
     </div>
