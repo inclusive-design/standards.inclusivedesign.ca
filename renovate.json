@@ -2,6 +2,19 @@
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
 	"extends": [
 		"config:recommended",
-		"github>inclusive-design/renovate-config"
+		"github>inclusive-design/renovate-config",
+		"customManagers:githubActionsVersions"
+	],
+	"packageRules": [
+		{
+			"description": "Don't upgrade test-deploy.yml workflow's GHA runners.",
+			"matchDatasources": [
+				"github-runners"
+			],
+			"matchFileNames": [
+				".github/workflows/test-deploy.yml"
+			],
+			"enabled": false
+		}
 	]
 }

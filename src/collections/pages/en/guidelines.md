@@ -29,11 +29,12 @@ outro: |-
 
   Visit the actions library to see a list of actions to make the standards development process more inclusive, organized by the 5 core stages and covering 18 topics. From there, you can select a specific action to learn more about.
 
+  ### [Getting Started](/guidelines/getting-started/)
+
+  Not sure where to begin? Check out the [getting started](/guidelines/getting-started) page where you will find a set of questions to help you assess the accessibility of your organization.
+
   <!-- search -->
 
-  ## Getting Started
-
-  Not sure where to begin? Check out the [getting started](/guidelines/getting-started) page.
 
   ## Help Us Build the Knowledge Base
 
