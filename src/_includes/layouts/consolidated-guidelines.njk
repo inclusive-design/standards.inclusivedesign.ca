@@ -99,6 +99,25 @@
 	</ul>
 	{% endif %}
     {% endfor %}
+
+	<h2>{% __ 'getting-started' %} </h2>
+	{% set gettingStartedPage = collections['pages_' + lang] | find('data.translationKey', 'getting-started') %}
+	{{ gettingStartedPage.data.bannerText }}
+	{% set questions = collections['questions_' + lang] %}
+	<ol>
+	{% for question in questions %}
+		<li>
+			{{question.data.question }}
+			<ul>
+			{% for actionId in question.data.relatedActions %}
+				{% set action = collections['actions_' + lang] | find('data.uuid', actionId) %}
+		        <li><a href="#{{ action.data.title | slugify }}">{{ action.data.title }}</a></li>
+			{% endfor %}
+			</ul>
+		</li>
+	{% endfor %}
+	</ol>
+
     <h2>{% __ 'glossary' %}</h2>
 	{% set terms = collections['terms_' + lang] %}
 	<dl>
