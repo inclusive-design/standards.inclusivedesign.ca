@@ -1,0 +1,59 @@
+@charset "UTF-8";
+
+/* Abstracts */
+@import url("./abstracts/_variables.css");
+
+/* Base */
+@import url("./base/_reset.css");
+@import url("./base/_utils.css");
+@import url("./base/_fonts.css");
+@import url("./base/_base.css");
+@import url("./base/_typography.css");
+
+h1, h2 {
+    padding-top: 5rem;
+}
+
+h3 {
+    padding-top: 2rem;
+}
+
+a, a:visited {
+    color: inherit;
+}
+
+.light, .dark, .no-bg {
+    align-items: center;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    padding: 0 clamp(2vw, 6vw, 10vw);
+    padding-bottom: 7rem;
+    width: 100%;
+}
+
+.light > *, .dark > *, .no-bg > * {
+    box-sizing: border-box;
+    max-width: 65rem;
+    width: 100%;
+}
+
+.light {
+    background-color: var(--fl-bgColor, var(--color-indigo-200));
+        color: var(--fl-bgColor, var(--color-black));
+}
+
+.dark {
+    background-color: var(--fl-bgColor, var(--color-indigo-700)); 
+    color: var(--fl-fgColor, var(--color-white));
+}
+
+.gradient-bar {
+    background: linear-gradient(to right,
+        var(--color-guidelines-blue),
+        var(--color-guidelines-green) 35%,
+        var(--color-guidelines-yellow),
+        var(--color-guidelines-orange) 90%,
+        var(--color-guidelines-red));
+    height: 10px;
+}
