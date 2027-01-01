@@ -1,5 +1,12 @@
 # Changelog
 
+## [2027.1.0](https://github.com/inclusive-design/standards.inclusivedesign.ca/compare/v2026.12.0...v2027.1.0) (2027-01-01)
+
+
+### Miscellaneous Chores
+
+* **release:** bump version ([3d478e0](https://github.com/inclusive-design/standards.inclusivedesign.ca/commit/3d478e0f69ddd50aadd9fb4ede5928b24eca5ad5))
+
 ## [2026.12.0](https://github.com/inclusive-design/standards.inclusivedesign.ca/compare/v2026.10.1...v2026.12.0) (2026-12-08)
 
 
